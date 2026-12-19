@@ -1,0 +1,11 @@
+# Gestión por resultados con IA
+
+> Un modelo de gestión que dirige resultados y no actividades cuando la IA multiplica el software, los documentos y los reportes: contratos de resultados, progreso y pronóstico, gestión por excepción, decisiones estructuradas, información en capas para la gerencia, adopción que se mide, beneficios comprobados, aprendizaje continuo y la plataforma, los agentes y el piloto de noventa días que lo ponen en marcha.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/gestion-por-resultados/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/gestion-por-resultados/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/gestion-por-resultados/temario.md)
