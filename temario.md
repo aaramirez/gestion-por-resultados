@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 16 capítulos con sus secciones y sus laboratorios. Está en revisión: todavía puede cambiar.*
+*Los 16 capítulos con sus secciones y sus laboratorios.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/gestion-por-resultados/temario.html.
 
@@ -203,7 +203,7 @@ Una interfaz organizada por resultados, desviaciones y decisiones en lugar de ap
 
 **Laboratorios**
 
-- El espacio de Ricardo: navega de «costo de adquisición −6 %» hasta la causa, la decisión pendiente y la evidencia
+- El espacio de Ricardo: navega de «costo de material −3,3 %» hasta la causa, la decisión pendiente y la evidencia
 - Agenda gerencial: elimina reuniones e informes sin decisión pendiente y mira cuántas horas libera la semana
 
 **La idea clave:** La gerencia ve lo que importa e interviene cuando corresponde; el resto está disponible, no impuesto.
@@ -245,8 +245,8 @@ Separar el despliegue técnico de la habilitación de las personas, expandir por
 
 **Laboratorios**
 
-- Embudo de adopción: mueve la tasa de cada etapa del asistente de compras y mira cuántos compradores llegan a un beneficio comprobado
 - Saturación: agrega cambios al calendario del equipo de compras y mira cuándo la carga supera la capacidad de absorción
+- Embudo de adopción: mueve la tasa de cada etapa del asistente de compras y mira cuántos compradores llegan a un beneficio comprobado
 
 **Prácticas**
 

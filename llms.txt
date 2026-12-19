@@ -9,3 +9,34 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/gestion-por-resultados/temario.md)
+
+## Parte 1 · El problema y la unidad de gestión
+
+- [01. Producir no es lograr](https://aaramirez.github.io/gestion-por-resultados/01-producir-no-es-lograr.md)
+- [02. El resultado como unidad](https://aaramirez.github.io/gestion-por-resultados/02-el-resultado-como-unidad.md)
+- [03. El modelo operativo](https://aaramirez.github.io/gestion-por-resultados/03-el-modelo-operativo.md)
+
+## Parte 2 · Gestionar resultados
+
+- [04. El contrato de resultados](https://aaramirez.github.io/gestion-por-resultados/04-contrato-de-resultados.md)
+- [05. Progreso, estado y pronóstico](https://aaramirez.github.io/gestion-por-resultados/05-progreso-estado-y-pronostico.md)
+- [06. Gestión por excepción](https://aaramirez.github.io/gestion-por-resultados/06-gestion-por-excepcion.md)
+
+## Parte 3 · Decidir con menos ruido
+
+- [07. Objetos de decisión](https://aaramirez.github.io/gestion-por-resultados/07-objetos-de-decision.md)
+- [08. Información en capas](https://aaramirez.github.io/gestion-por-resultados/08-informacion-en-capas.md)
+- [09. El espacio del ejecutivo](https://aaramirez.github.io/gestion-por-resultados/09-espacio-del-ejecutivo.md)
+
+## Parte 4 · De la capacidad al valor
+
+- [10. Descubrir antes de construir](https://aaramirez.github.io/gestion-por-resultados/10-descubrir-antes-de-construir.md)
+- [11. Adopción que se mide](https://aaramirez.github.io/gestion-por-resultados/11-adopcion-que-se-mide.md)
+- [12. Beneficios comprobados](https://aaramirez.github.io/gestion-por-resultados/12-beneficios-comprobados.md)
+- [13. Aprender y mejorar](https://aaramirez.github.io/gestion-por-resultados/13-aprender-y-mejorar.md)
+
+## Parte 5 · Agentes, plataforma y puesta en marcha
+
+- [14. Agentes y autonomía](https://aaramirez.github.io/gestion-por-resultados/14-agentes-y-autonomia.md)
+- [15. Plataforma, datos y eventos](https://aaramirez.github.io/gestion-por-resultados/15-plataforma-datos-y-eventos.md)
+- [16. El piloto de 90 días](https://aaramirez.github.io/gestion-por-resultados/16-el-piloto-de-90-dias.md)
