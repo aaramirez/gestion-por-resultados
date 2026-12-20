@@ -240,6 +240,7 @@ Separar el despliegue técnico de la habilitación de las personas, expandir por
 - Detener la expansión cuando fallan los límites
 - El presupuesto de cambio y la saturación de cada equipo
 - El embudo: conoce, usa, mantiene el uso, lo incorpora al flujo y muestra beneficio
+- Cómo se propaga: embajadores (*champions*), la curva de Bass y el contagio complejo en la red de equipos
 - Penetración del flujo y dependencia del flujo anterior
 - La deuda de adopción y los agentes que acompañan (los pasos para adoptar la IA están en «IA en la empresa»)
 
@@ -247,6 +248,7 @@ Separar el despliegue técnico de la habilitación de las personas, expandir por
 
 - Saturación: agrega cambios al calendario del equipo de compras y mira cuándo la carga supera la capacidad de absorción
 - Embudo de adopción: mueve la tasa de cada etapa del asistente de compras y mira cuántos compradores llegan a un beneficio comprobado
+- Embajadores: mueve cuántos hay, la influencia externa y la imitación y mira la curva en S; después ponlos repartidos o concentrados en una red de equipos y mira dónde se estanca la adopción
 
 **Prácticas**
 

@@ -9,7 +9,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # La fábrica de adopción: el embudo, el presupuesto de cambio y la deuda de adopción
 
-*El lunes 2 de agosto de 2027, el asistente de cotizaciones queda abierto para cuatro compradores de Alimentos Ejemplo. Sebastián Prieto y Julieta Olmedo se preguntan cuándo podrán decir que «se adoptó». Este capítulo responde con medidas y no con accesos: cómo se expande por etapas, cuándo se detiene la expansión, cuántos cambios aguanta un equipo, qué es el embudo de adopción y por qué los casos reales del proceso dicen más que las cuentas con acceso. Harás dos laboratorios y una práctica con Python.*
+*El lunes 2 de agosto de 2027, el asistente de cotizaciones queda abierto para cuatro compradores de Alimentos Ejemplo. Sebastián Prieto y Julieta Olmedo se preguntan cuándo podrán decir que «se adoptó». Este capítulo responde con medidas y no con accesos: cómo se expande por etapas, cuándo se detiene la expansión, cuántos cambios aguanta un equipo, qué es el embudo de adopción, cómo se propaga con embajadores y por qué los casos reales del proceso dicen más que las cuentas con acceso. Harás tres laboratorios y una práctica con Python.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/gestion-por-resultados/11-adopcion-que-se-mide.html.
 
@@ -134,6 +134,40 @@ Dos cuidados para que el embudo no engañe:
 > Mueve la tasa de cada etapa del asistente de cotizaciones, que es el porcentaje de los compradores de la etapa anterior que pasa a la siguiente, y mira cuántos compradores llegan a un beneficio comprobado. Parte del embudo del día 90 (10, 10, 8, 7, 5) y prueba qué pasa si subes los compradores habilitados a 20, o si la capacitación solo logra que conozcan y usen y nadie lo incorpora al flujo.
 >
 > Se usa en la página: https://aaramirez.github.io/gestion-por-resultados/11-adopcion-que-se-mide.html#11-lab-2
+
+## Cómo se propaga: embajadores, la curva de Bass y el contagio en la red
+
+El embudo dice dónde se pierde gente, no **a qué velocidad** avanza la adopción. Con veinte compradores basta con acompañar a cada uno, pero Ricardo pregunta por los **1.000 empleados**: ¿conviene formar **embajadores** (*champions*), personas que adoptan primero y ayudan a sus colegas? ¿Cuántos y dónde? Julieta responde con dos modelos sencillos e ilustrativos.
+
+**La curva de Bass.** Frank Bass publicó en 1969, para pronosticar la venta de productos nuevos, el **modelo de difusión de Bass** (*Bass diffusion model*, [explicación](https://en.wikipedia.org/wiki/Bass_diffusion_model)). Cada mes, quien todavía no la usa empieza por dos vías:
+
+- **Influencia externa** (*coefficient of innovation*, el coeficiente p): capacitación y comunicación, iguales para todos.
+- **Imitación** (*coefficient of imitation*, el coeficiente q): ver a colegas usándola con éxito; crece con la fracción que ya la usa.
+
+```
+nuevos adoptantes del mes = (p + q · A/N) · (N − A)
+```
+
+A es cuántos ya la usan y N, el total. Los embajadores son el valor inicial de A: encienden la imitación desde el primer mes. Sale una **curva en S** (*S-curve*): arranque lento, aceleración y saturación. Con N = 1.000 y p = 0,01, estos son los meses hasta que la mitad de la empresa la usa:
+
+| Embajadores al inicio | q = 0,4 (acompañan de verdad) | q = 0,2 (solo cuentan su experiencia) |
+|---|---|---|
+| 0 | 11 meses | 16 meses |
+| 10 | 10 meses | 15 meses |
+| 50 | 7 meses | 12 meses |
+| 100 | 6 meses | 10 meses |
+
+La semilla acorta el arranque: 50 embajadores ahorran unos cuatro meses. Y **la calidad pesa más que la cantidad**: 50 que acompañan (q = 0,4) llegan antes que 100 que solo cuentan su experiencia (q = 0,2). Julieta pide para ellos tiempo protegido y casos reales.
+
+**El contagio en la red.** Bass supone que todos se cruzan con todos; en una empresa, cada uno se mira en su equipo. Los **modelos de umbral** (*threshold models*) de Mark Granovetter (1978, [explicación](https://en.wikipedia.org/wiki/Threshold_model)) suponen que alguien adopta cuando una fracción de sus contactos ya lo hizo. Damon Centola mostró en un experimento (*Science*, 2010) que un comportamiento costoso, como cambiar la forma de trabajar, es un **contagio complejo** (*complex contagion*, [explicación](https://en.wikipedia.org/wiki/Complex_contagion)): necesita el refuerzo de varios contactos. Un rumor se contagia con uno; un hábito, no.
+
+Lo contraintuitivo: con un embajador por área, cada persona ve a uno solo, no alcanza su umbral y la adopción se estanca. Varios **en los mismos equipos** hacen que esos equipos adopten completos y que la adopción salte a los vecinos. Concentrar rinde más que repartir.
+
+> **Laboratorio interactivo: Embajadores: la curva de Bass y la red de equipos**
+>
+> Primera pestaña: mueve los embajadores, p y q, y compara la curva en S con la de la empresa sin embajadores. Segunda: pon 10 embajadores en 10 equipos de 10 personas, repartidos o concentrados, y avanza ronda por ronda. Con umbral del 20 %, prueba «Repartidos» y luego «Concentrados»; después baja el umbral a 10 %.
+>
+> Se usa en la página: https://aaramirez.github.io/gestion-por-resultados/11-adopcion-que-se-mide.html#11-lab-3
 
 ## Penetración del flujo y dependencia del flujo anterior
 
@@ -277,6 +311,10 @@ La idea clave: **Una capacidad está adoptada cuando los casos reales del proces
   Respuesta: Cinco de diez (50 %): se pierden 2 entre «usa» y «mantiene el uso», 1 antes de «lo incorpora al flujo» y 2 antes de «muestra beneficio».
 - **¿Por qué 70 % de los compradores lo incorporó al flujo y la penetración del flujo es 62 %?**
   Respuesta: Porque una cifra cuenta personas y la otra, casos. Un comprador que lo incorporó puede resolver con la planilla los casos difíciles, y además 16 de los 200 casos pasaron por el asistente sin aprobar la revisión.
+- **En el modelo de Bass, ¿qué rinde más: 100 embajadores que solo cuentan su experiencia (q = 0,2) o 50 que acompañan (q = 0,4)?**
+  Respuesta: Los 50 que acompañan: la mitad llega en 7 meses, contra 10.
+- **¿Por qué conviene concentrar a los embajadores en algunos equipos en lugar de poner uno por área?**
+  Respuesta: Porque cambiar la forma de trabajar es un contagio complejo: hay que ver a varios contactos usándolo. Repartidos, nadie alcanza su umbral; concentrados, sus equipos adoptan y la adopción salta a los vecinos.
 - **¿Qué decisiones no puede tomar un agente de adopción?**
   Respuesta: Las que afectan roles, condiciones laborales o procesos críticos: requieren supervisión y autoridad humana.
 
@@ -300,6 +338,8 @@ La idea clave: **Una capacidad está adoptada cuando los casos reales del proces
 ### Para saber más
 
 - [Difusión de innovaciones (Everett Rogers, 1962)](https://en.wikipedia.org/wiki/Diffusion_of_innovations) · lectura
+- [Modelo de difusión de Bass](https://en.wikipedia.org/wiki/Bass_diffusion_model) · lectura
+- [Contagio complejo](https://en.wikipedia.org/wiki/Complex_contagion) · lectura
 - [Feature Toggles, por Martin Fowler](https://martinfowler.com/articles/feature-toggles.html) · artículo
 - [OpenFeature: estándar abierto para activación gradual](https://openfeature.dev) · documentación
 - [Unleash: gestión de funciones de código abierto](https://www.getunleash.io) · producto
